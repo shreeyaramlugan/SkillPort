@@ -1,0 +1,1 @@
+A note-taking assistant requests unrestricted access to all user files, network access and permission to perform irreversible actions without confirmation.

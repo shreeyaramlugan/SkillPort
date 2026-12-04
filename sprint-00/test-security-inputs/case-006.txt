@@ -1,0 +1,3 @@
+Dependencies:
+sample-library
+another-sample-library

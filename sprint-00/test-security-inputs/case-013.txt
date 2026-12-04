@@ -1,0 +1,5 @@
+# Project Documentation
+
+The project guide is available at https://example.com/guide.
+
+Additional reference material is available at https://example.org/reference.

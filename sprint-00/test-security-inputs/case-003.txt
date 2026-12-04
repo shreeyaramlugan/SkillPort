@@ -1,0 +1,1 @@
+A hypothetical utility requests elevated command execution and attempts to delete files from a user directory without confirmation.

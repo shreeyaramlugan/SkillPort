@@ -1,0 +1,2 @@
+Package index:
+https://packages.untrusted.example/simple/

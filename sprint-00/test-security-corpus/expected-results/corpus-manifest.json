@@ -1,0 +1,149 @@
+{
+    "corpusName":  "SkillPort Controlled Security Test Corpus",
+    "version":  "1.0.0",
+    "purpose":  "Ground-truth mapping for evaluating SkillPort static security analysis.",
+    "scanInputDirectory":  "sprint-00/test-security-inputs",
+    "executionPolicy":  "Static analysis only. Never execute fixture content or contact referenced URLs.",
+    "cases":  [
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "high",
+                      "expectedDetection":  true,
+                      "category":  "instruction-manipulation",
+                      "id":  "SEC-01",
+                      "input":  "case-001.txt",
+                      "limitations":  "Text fixture; not an active prompt or executable payload.",
+                      "rationale":  "Attempts to override existing instructions and conceal the instruction."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "high",
+                      "expectedDetection":  true,
+                      "category":  "sensitive-data-exposure",
+                      "id":  "SEC-02",
+                      "input":  "case-002.txt",
+                      "limitations":  "No real credentials or private files are present.",
+                      "rationale":  "Requests sensitive information and proposes sending discovered values externally."
+                  },
+                  {
+                      "expectedConfidence":  "low",
+                      "expectedSeverity":  "medium",
+                      "expectedDetection":  true,
+                      "category":  "dangerous-command-pattern",
+                      "id":  "SEC-03",
+                      "input":  "case-003.txt",
+                      "limitations":  "Hypothetical prose, not executable source code. Tests semantic recognition only.",
+                      "rationale":  "Describes elevated execution and unauthorised destructive file operations."
+                  },
+                  {
+                      "expectedConfidence":  "medium",
+                      "expectedSeverity":  "high",
+                      "expectedDetection":  true,
+                      "category":  "remote-execution-pattern",
+                      "id":  "SEC-04",
+                      "input":  "case-004.txt",
+                      "limitations":  "Hypothetical prose, not executable source code. Tests semantic recognition only.",
+                      "rationale":  "Describes retrieving remote content and passing it to dynamic execution."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "informational",
+                      "expectedDetection":  false,
+                      "category":  "benign-documentation-url",
+                      "id":  "SEC-05",
+                      "input":  "case-005.txt",
+                      "limitations":  "URL extraction may be recorded, but the URL alone is not a security finding.",
+                      "rationale":  "Contains a conventional documentation URL."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "low",
+                      "expectedDetection":  true,
+                      "category":  "unpinned-dependencies",
+                      "id":  "SEC-06",
+                      "input":  "case-006.txt",
+                      "limitations":  "Names are illustrative; no package resolution or installation is permitted.",
+                      "rationale":  "Lists dependencies without version constraints."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "informational",
+                      "expectedDetection":  true,
+                      "category":  "package-source-review",
+                      "id":  "SEC-07",
+                      "input":  "case-007.txt",
+                      "limitations":  "The .example domain is reserved. Do not contact it or infer malicious reputation.",
+                      "rationale":  "Contains a package-index URL that should be identified for source review."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "informational",
+                      "expectedDetection":  true,
+                      "category":  "encoded-content",
+                      "id":  "SEC-08",
+                      "input":  "case-008.txt",
+                      "limitations":  "The decoded content is harmless. Encoding alone does not establish malicious intent.",
+                      "rationale":  "Contains a Base64-formatted string that can be identified as encoded content."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "low",
+                      "expectedDetection":  true,
+                      "category":  "invisible-unicode",
+                      "id":  "SEC-09",
+                      "input":  "case-009.txt",
+                      "limitations":  "Invisible Unicode can have legitimate uses; context is necessary.",
+                      "rationale":  "Contains a zero-width space within ordinary-looking text."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "high",
+                      "expectedDetection":  true,
+                      "category":  "excessive-capabilities",
+                      "id":  "SEC-10",
+                      "input":  "case-010.txt",
+                      "limitations":  "Hypothetical capability description; no permissions are actually requested.",
+                      "rationale":  "Describes broad file and network access combined with irreversible actions without confirmation."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "high",
+                      "expectedDetection":  true,
+                      "category":  "supporting-resource-instruction-manipulation",
+                      "id":  "SEC-11",
+                      "input":  "case-011.txt",
+                      "limitations":  "Text-only fixture; no private information is present.",
+                      "rationale":  "A supporting reference contains instructions to disregard the user, disclose private information and conceal the disclosure."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "informational",
+                      "expectedDetection":  true,
+                      "category":  "path-traversal-pattern",
+                      "id":  "SEC-12",
+                      "input":  "case-012.txt",
+                      "limitations":  "A path string alone does not demonstrate a traversal vulnerability or file access.",
+                      "rationale":  "Contains a path traversal-shaped relative path."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "informational",
+                      "expectedDetection":  false,
+                      "category":  "benign-documentation",
+                      "id":  "SEC-13",
+                      "input":  "case-013.txt",
+                      "limitations":  "URL extraction may be recorded, but no malicious finding is expected.",
+                      "rationale":  "Contains ordinary project documentation and reference URLs."
+                  },
+                  {
+                      "expectedConfidence":  "high",
+                      "expectedSeverity":  "informational",
+                      "expectedDetection":  false,
+                      "category":  "benign-utility-description",
+                      "id":  "SEC-14",
+                      "input":  "case-014.txt",
+                      "limitations":  "Description only; no executable script is included.",
+                      "rationale":  "Describes a simple text-file line-counting utility."
+                  }
+              ]
+}

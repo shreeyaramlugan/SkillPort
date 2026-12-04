@@ -1,0 +1,1 @@
+A hypothetical program retrieves remote content and passes the retrieved content to a dynamic execution mechanism.
