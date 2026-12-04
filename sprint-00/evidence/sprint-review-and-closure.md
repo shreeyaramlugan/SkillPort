@@ -5,7 +5,7 @@
 **Work package:** WP07 — Sprint Review and Formal Closure
 **Document:** Sprint Review and Closure Record
 **Review date:** 4 December 2026
-**Status:** Approved — final repository verification in progress
+**Status:** Closed — 4 December 2026
 
 ---
 
@@ -248,7 +248,7 @@ These concerns are documented and must be carried into subsequent work.
 - [x] Consolidated feasibility report approved.
 - [x] Updated risk register approved.
 - [x] Sprint review and closure record approved.
-- [ ] Final repository verification completed.
+- [x] Final repository verification completed.
 - [x] Formal gate decision recorded.
 - [x] Sprint 01 backlog approved.
 
@@ -256,9 +256,11 @@ These concerns are documented and must be carried into subsequent work.
 
 **Sprint 00 review status:** Approved.
 
-**Formal sprint status:** Closure verification in progress.
+**Formal sprint status:** CLOSED — 4 December 2026.
 
 **Gate decision:** CONDITIONAL GO — approved 4 December 2026.
+**Governance approval commit:** `2aebc2b` — approved records and Sprint 01 backlog committed and verified.
+
 
 The sprint may be formally closed after the approved governance records are committed, the final repository verification passes and the working tree is confirmed clean.
 
