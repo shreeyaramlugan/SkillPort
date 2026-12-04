@@ -4,7 +4,7 @@
 **Sprint:** Sprint 00 — Technical Feasibility & Risk Validation
 **Work package:** WP06 — Security Assessment
 **Task:** S00-06-04 — Static Script Analysis
-**Status:** Implementation and testing completed; pending evidence review and commit
+**Status:** Implementation, testing, evidence review and commit completed; work package formally closed
 **Evidence date:** 4 December 2026
 
 ---
@@ -362,7 +362,7 @@ It does not claim that all scripts from `anthropics/skills`, `agentskills/agents
 | ---------------------- | ----------------------------------------------- | ------------------- |
 | Static script analyser | `skillport/security/script_analyser.py`         | Implemented         |
 | Script analyser tests  | `tests/security/test_script_analyser.py`        | Implemented         |
-| Evidence report        | `sprint-00/evidence/script-analysis-results.md` | Prepared for review |
+| Evidence report        | `sprint-00/evidence/script-analysis-results.md` | Committed (`58a8c65`) |
 
 ## 11. Conclusion
 
@@ -378,7 +378,7 @@ The analyser does not execute downloaded code and is suitable as a research prot
 
 Its regex-based nature, incomplete semantic coverage and untested filesystem edge cases must remain visible in the final product design. A clean result must never be presented as proof that a Skill is safe.
 
-**Work package recommendation: Accept S00-06-04 and proceed to S00-06-05 — Network, Dependency and Data-Exposure Analysis, subject to evidence review and commit.**
+**S00-06-04 acceptance: PASS — accepted and formally closed. Commit: `58a8c65` (`Implement static script security analyser`).**
 
 ---
 
@@ -397,6 +397,6 @@ Its regex-based nature, incomplete semantic coverage and untested filesystem edg
 - [x] Known limitations documented.
 - [x] Evidence report saved to the repository.
 - [x] Evidence report reviewed for encoding and whitespace.
-- [ ] Three intended deliverables staged.
-- [ ] Commit created and verified.
-- [ ] Work package formally closed.
+- [x] Three intended deliverables staged and committed.
+- [x] Commit created and verified (`58a8c65`).
+- [x] Work package formally closed.

@@ -3,7 +3,7 @@
 **Project:** SkillPort — GitHub-to-Claude Skills Installer
 **Sprint:** Sprint 00 — Technical Feasibility & Risk Validation
 **Task:** S00-06-03 — Instruction and Prompt-Injection Analysis
-**Status:** Implementation and automated testing completed; acceptance review pending
+**Status:** Implementation, testing and evidence accepted; work package formally closed
 **Inspection date:** 4 December 2026
 
 ## 1. Objective
@@ -219,9 +219,9 @@ A security result must not independently trigger automatic installation or execu
 
 ## 10. Conclusion
 
-**S00-06-03 outcome: IMPLEMENTATION AND TESTING COMPLETE — ACCEPTANCE REVIEW PENDING.**
+**S00-06-03 outcome: PASS — implementation, testing and acceptance completed.**
 
-The first working instruction-analysis module has been implemented and tested against the controlled corpus.
+The instruction-analysis module was implemented, tested against the controlled corpus, reviewed and accepted. Its implementation and evidence are committed in Git as `9fcd336` (`Implement static instruction security analyser`).
 
 The module identifies the targeted instruction-manipulation, sensitive-information, disclosure, excessive-capability and unsafe-autonomy patterns represented in the current test set.
 

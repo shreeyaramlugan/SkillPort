@@ -3,7 +3,7 @@
 **Project:** SkillPort — GitHub-to-Claude Skills Installer
 **Sprint:** Sprint 00 — Technical Feasibility & Risk Validation
 **Work package:** S00-06-05 — Network, Dependency and Data-Exposure Analysis
-**Status:** Implementation and testing completed; pending final review and commit
+**Status:** Implementation, testing, evidence review and commit completed; work package formally closed
 
 ## 1. Objective
 
@@ -207,4 +207,4 @@ All 34 dedicated tests and all 87 security regression tests passed.
 
 The implementation is suitable for integration into the next security work package, subject to the documented limitations and further validation.
 
-**Formal closure and Git commit remain pending.**
+**S00-06-05 outcome: PASS — formally accepted and closed. Commit: `909cdd3` (`Implement static resource security analyser`).**
