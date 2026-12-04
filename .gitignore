@@ -1,0 +1,15 @@
+# Python bytecode and cache directories
+__pycache__/
+*.py[cod]
+
+# Python virtual environments
+.venv/
+venv/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated Sprint 00 ZIP artefacts
+sprint-00/artifacts/*.zip
